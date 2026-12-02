@@ -98,3 +98,491 @@ measuredProperty: dcid:count
 statType: dcid:measuredValue
 age: dcid:Years18Onwards
 placeOfResidenceClassification: dcid:Rural
+
+Node: dcid:Annual_Count_MedicalConditionIncident_AIDS_ConfirmedCase
+typeOf: dcid:StatisticalVariable
+populationType: dcid:MedicalConditionIncident
+measuredProperty: dcid:count
+measurementQualifier: dcid:Annual
+statType: dcid:measuredValue
+name: "Annual count of confirmed AIDS cases"
+alternateName: "AIDS Jumlah Kasus@id"
+incidentType: dcid:AIDS
+medicalStatus: dcid:ConfirmedCase
+
+Node: dcid:Annual_Count_MedicalConditionIncident_AIDS_NewlyConfirmedCase
+typeOf: dcid:StatisticalVariable
+populationType: dcid:MedicalConditionIncident
+measuredProperty: dcid:count
+measurementQualifier: dcid:Annual
+statType: dcid:measuredValue
+name: "Annual count of newly confirmed AIDS cases"
+alternateName: "AIDS Kasus Baru@id"
+incidentType: dcid:AIDS
+medicalStatus: dcid:NewlyConfirmedCase
+
+Node: dcid:Annual_Count_MedicalConditionIncident_AIDS_PatientDeceased
+typeOf: dcid:StatisticalVariable
+populationType: dcid:MedicalConditionIncident
+measuredProperty: dcid:count
+measurementQualifier: dcid:Annual
+statType: dcid:measuredValue
+name: "Annual count of deceased AIDS patients"
+alternateName: "AIDS Meninggal@id"
+incidentType: dcid:AIDS
+medicalStatus: dcid:PatientDeceased
+
+Node: dcid:Annual_CumulativeCount_MedicalConditionIncident_AIDS_ConfirmedCase
+typeOf: dcid:StatisticalVariable
+populationType: dcid:MedicalConditionIncident
+measuredProperty: dcid:cumulativeCount
+measurementQualifier: dcid:Annual
+statType: dcid:measuredValue
+name: "Annual cumulative count of confirmed AIDS cases"
+alternateName: "AIDS Kasus Kumulatif@id"
+incidentType: dcid:AIDS
+medicalStatus: dcid:ConfirmedCase
+
+Node: dcid:Annual_CumulativeCount_MedicalConditionIncident_AIDS_ConfirmedCase_AsAFractionOf_Count_Person
+typeOf: dcid:StatisticalVariable
+populationType: dcid:MedicalConditionIncident
+measuredProperty: dcid:cumulativeCount
+measurementQualifier: dcid:Annual
+statType: dcid:measuredValue
+measurementDenominator: dcid:Count_Person
+name: "Annual cumulative AIDS case rate per capita"
+alternateName: "AIDS Angka Kumulatif Kasus@id"
+incidentType: dcid:AIDS
+medicalStatus: dcid:ConfirmedCase
+
+Node: dcid:Count_HealthEstablishment_GeneralHospitals
+typeOf: dcid:StatisticalVariable
+populationType: dcid:HealthEstablishment
+measuredProperty: dcid:count
+statType: dcid:measuredValue
+name: "Count of general hospitals"
+alternateName: "Total General Hospitals@id"
+healthEstablishmentType: dcid:GeneralHospitals
+
+Node: dcid:Count_HealthEstablishment_PublicHealthCenters
+typeOf: dcid:StatisticalVariable
+populationType: dcid:HealthEstablishment
+measuredProperty: dcid:count
+statType: dcid:measuredValue
+name: "Count of public health centers"
+alternateName: "Total Public Health Centers@id"
+healthEstablishmentType: dcid:PublicHealthCenters
+
+Node: dcid:Count_HealthEstablishment_SpecialHospitals
+typeOf: dcid:StatisticalVariable
+populationType: dcid:HealthEstablishment
+measuredProperty: dcid:count
+statType: dcid:measuredValue
+name: "Count of special hospitals"
+alternateName: "Total Special Hospitals@id"
+healthEstablishmentType: dcid:SpecialHospitals
+
+Node: dcid:Count_MedicalConditionIncident_ConditionDengueHemorrhagicFever
+typeOf: dcid:StatisticalVariable
+populationType: dcid:MedicalConditionIncident
+measuredProperty: dcid:count
+statType: dcid:measuredValue
+name: "Count of dengue hemorrhagic fever cases"
+alternateName: "DHF Diseases@id"
+medicalCondition: dcid:DengueHemorrhagicFever
+
+Node: dcid:Count_MedicalConditionIncident_ConditionDiarrhea
+typeOf: dcid:StatisticalVariable
+populationType: dcid:MedicalConditionIncident
+measuredProperty: dcid:count
+statType: dcid:measuredValue
+name: "Count of diarrhea cases"
+alternateName: "Diarrhea Diseases@id"
+medicalCondition: dcid:Diarrhea
+
+Node: dcid:Count_MedicalConditionIncident_ConditionTetanusNeonatorum
+typeOf: dcid:StatisticalVariable
+populationType: dcid:MedicalConditionIncident
+measuredProperty: dcid:count
+statType: dcid:measuredValue
+name: "Count of neonatal tetanus cases"
+alternateName: "Tetanus Neonatorum Diseases@id"
+medicalCondition: dcid:TetanusNeonatorum
+
+Node: dcid:Count_Person_15To49Years_ContraceptionMethod_Female_Married_AsAFractionOf_Count_Person_15To49Year_Female_Married
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:count
+statType: dcid:measuredValue
+measurementDenominator: dcid:Count_Person_15To49Year_Female_Married
+name: "Percentage of married females aged 15 to 49 using contraception"
+age: dcid:Years15To49
+alternateName: "Married Women Aged 15-49 Using Contraception@id"
+birthControlMethod: dcid:ContraceptionMethod
+gender: dcid:Female
+maritalStatus: dcid:Married
+
+Node: dcid:Count_Person_Female_ConditionDiseasedPerson_AsAFractionOf_Count_Person_Female
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:count
+statType: dcid:measuredValue
+measurementDenominator: dcid:Count_Person_Female
+name: "Percentage of females reporting health complaints"
+alternateName: "Persentase di PEREMPUAN yang Melaporkan Masalah Kesehatan@id"
+gender: dcid:Female
+medicalCondition: dcid:DiseasedPerson
+
+Node: dcid:Count_Person_Female_ConditionDiseasedPerson_Rural_AsAFractionOf_Count_Person_Rural_Female
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:count
+statType: dcid:measuredValue
+measurementDenominator: dcid:Count_Person_Rural_Female
+name: "Percentage of females in rural areas reporting health complaints"
+alternateName: "Persentase di PEREMPUAN Perdesaan yang Melaporkan Masalah Kesehatan@id"
+gender: dcid:Female
+medicalCondition: dcid:DiseasedPerson
+placeOfResidenceClassification: dcid:Rural
+
+Node: dcid:Count_Person_Female_ConditionDiseasedPerson_Urban_AsAFractionOf_Count_Person_Urban_Female
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:count
+statType: dcid:measuredValue
+measurementDenominator: dcid:Count_Person_Urban_Female
+name: "Percentage of females in urban areas reporting health complaints"
+alternateName: "Persentase di PEREMPUAN Perkotaan yang Melaporkan Masalah Kesehatan@id"
+gender: dcid:Female
+medicalCondition: dcid:DiseasedPerson
+placeOfResidenceClassification: dcid:Urban
+
+Node: dcid:Count_Person_Male_ConditionDiseasedPerson_AsAFractionOf_Count_Person_Male
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:count
+statType: dcid:measuredValue
+measurementDenominator: dcid:Count_Person_Male
+name: "Percentage of males reporting health complaints"
+alternateName: "Persentase di LAKILAKI yang Melaporkan Masalah Kesehatan@id"
+gender: dcid:Male
+medicalCondition: dcid:DiseasedPerson
+
+Node: dcid:Count_Person_Male_ConditionDiseasedPerson_Rural_AsAFractionOf_Count_Person_Rural_Male
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:count
+statType: dcid:measuredValue
+measurementDenominator: dcid:Count_Person_Rural_Male
+name: "Percentage of males in rural areas reporting health complaints"
+alternateName: "Persentase di LAKILAKI Perdesaan yang Melaporkan Masalah Kesehatan@id"
+gender: dcid:Male
+medicalCondition: dcid:DiseasedPerson
+placeOfResidenceClassification: dcid:Rural
+
+Node: dcid:Count_Person_Male_ConditionDiseasedPerson_Urban_AsAFractionOf_Count_Person_Urban_Male
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:count
+statType: dcid:measuredValue
+measurementDenominator: dcid:Count_Person_Urban_Male
+name: "Percentage of males in urban areas reporting health complaints"
+alternateName: "Persentase di LAKILAKI Perkotaan yang Melaporkan Masalah Kesehatan@id"
+gender: dcid:Male
+medicalCondition: dcid:DiseasedPerson
+placeOfResidenceClassification: dcid:Urban
+
+Node: dcid:Percent_Person_Female_OutpatientTreatment_BPSOtherHealthEstablishments
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of females receiving outpatient treatment at other BPS health establishments"
+alternateName: "BPS Badan Kesehatan Lainnya@id"
+gender: dcid:Female
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:BPS_OtherHealthEstablishments
+
+Node: dcid:Percent_Person_Female_OutpatientTreatment_BatraPractice
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of females receiving outpatient treatment at batra traditional health practices"
+alternateName: "Latihan Batra@id"
+gender: dcid:Female
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:BatraPractice
+
+Node: dcid:Percent_Person_Female_OutpatientTreatment_BirthAttendant
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of females receiving outpatient treatment at birth attendant practices"
+alternateName: "Petugas Kelahiran@id"
+gender: dcid:Female
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:BirthAttendant
+
+Node: dcid:Percent_Person_Female_OutpatientTreatment_CommunityHealthCenter
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of females receiving outpatient treatment at community health centers"
+alternateName: "Pusat Kesehatan Masyarakat@id"
+gender: dcid:Female
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:CommunityHealthCenter
+
+Node: dcid:Percent_Person_Female_OutpatientTreatment_CommunityHealthResource
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of females receiving outpatient treatment at community-based health resources"
+alternateName: "Sumber Daya Kesehatan Masyarakat@id"
+gender: dcid:Female
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:CommunityHealthResource
+
+Node: dcid:Percent_Person_Female_OutpatientTreatment_DoctorPracticeOrPolyclinic
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of females receiving outpatient treatment at doctor practices or polyclinics"
+alternateName: "Poliklinik Praktek Dokter@id"
+gender: dcid:Female
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:DoctorPracticeOrPolyclinic
+
+Node: dcid:Percent_Person_Female_OutpatientTreatment_GovernmentHospital
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of females receiving outpatient treatment at government hospitals"
+alternateName: "Rumah Sakit Pemerintah@id"
+gender: dcid:Female
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:GovernmentHospital
+
+Node: dcid:Percent_Person_Female_OutpatientTreatment_HealthWorkerPractice
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of females receiving outpatient treatment at health worker practices"
+alternateName: "Praktik Tenaga Kesehatan@id"
+gender: dcid:Female
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:HealthWorkerPractice
+
+Node: dcid:Percent_Person_Female_OutpatientTreatment_JointClinicOrDoctorPractice
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of females receiving outpatient treatment at joint clinics or doctor practices"
+alternateName: "Klinik Bersama atau Praktek Dokter@id"
+gender: dcid:Female
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:JointClinicOrDoctorPractice
+
+Node: dcid:Percent_Person_Female_OutpatientTreatment_PracticeTraditionalOrAlternativeMedicine
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of females receiving outpatient treatment at traditional or alternative medicine practices"
+alternateName: "Mempraktikkan pengobatan tradisional atau alternatif@id"
+gender: dcid:Female
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:PracticeTraditionalOrAlternativeMedicine
+
+Node: dcid:Percent_Person_Female_OutpatientTreatment_PracticingDoctorOrMidwife
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of females receiving outpatient treatment at practicing doctors or midwives"
+alternateName: "Praktik Dokter atau Bidan@id"
+gender: dcid:Female
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:PracticingDoctorOrMidwife
+
+Node: dcid:Percent_Person_Female_OutpatientTreatment_PrivateHospital
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of females receiving outpatient treatment at private hospitals"
+alternateName: "Rumah Sakit swasta@id"
+gender: dcid:Female
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:PrivateHospital
+
+Node: dcid:Percent_Person_Female_OutpatientTreatment_VillageMaternityClinicOrIntegratedServiceOrMedicalCenter
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of females receiving outpatient treatment at village maternity clinics, integrated service posts, or medical centers"
+alternateName: "Klinik Bersalin Desa dan Pelayanan Terpadu dan Pusat Kesehatan@id"
+gender: dcid:Female
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:VillageMaternityClinicOrIntegratedServiceOrMedicalCenter
+
+Node: dcid:Percent_Person_Male_OutpatientTreatment_BPSOtherHealthEstablishments
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of males receiving outpatient treatment at other BPS health establishments"
+alternateName: "BPS Badan Kesehatan Lainnya@id"
+gender: dcid:Male
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:BPS_OtherHealthEstablishments
+
+Node: dcid:Percent_Person_Male_OutpatientTreatment_BatraPractice
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of males receiving outpatient treatment at batra traditional health practices"
+alternateName: "Latihan Batra@id"
+gender: dcid:Male
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:BatraPractice
+
+Node: dcid:Percent_Person_Male_OutpatientTreatment_BirthAttendant
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of males receiving outpatient treatment at birth attendant practices"
+alternateName: "Petugas Kelahiran@id"
+gender: dcid:Male
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:BirthAttendant
+
+Node: dcid:Percent_Person_Male_OutpatientTreatment_CommunityHealthCenter
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of males receiving outpatient treatment at community health centers"
+alternateName: "Pusat Kesehatan Masyarakat@id"
+gender: dcid:Male
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:CommunityHealthCenter
+
+Node: dcid:Percent_Person_Male_OutpatientTreatment_CommunityHealthResource
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of males receiving outpatient treatment at community-based health resources"
+alternateName: "Sumber Daya Kesehatan Masyarakat@id"
+gender: dcid:Male
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:CommunityHealthResource
+
+Node: dcid:Percent_Person_Male_OutpatientTreatment_DoctorPracticeOrPolyclinic
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of males receiving outpatient treatment at doctor practices or polyclinics"
+alternateName: "Poliklinik Praktek Dokter@id"
+gender: dcid:Male
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:DoctorPracticeOrPolyclinic
+
+Node: dcid:Percent_Person_Male_OutpatientTreatment_GovernmentHospital
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of males receiving outpatient treatment at government hospitals"
+alternateName: "Rumah Sakit Pemerintah@id"
+gender: dcid:Male
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:GovernmentHospital
+
+Node: dcid:Percent_Person_Male_OutpatientTreatment_HealthWorkerPractice
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of males receiving outpatient treatment at health worker practices"
+alternateName: "Praktik Tenaga Kesehatan@id"
+gender: dcid:Male
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:HealthWorkerPractice
+
+Node: dcid:Percent_Person_Male_OutpatientTreatment_JointClinicOrDoctorPractice
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of males receiving outpatient treatment at joint clinics or doctor practices"
+alternateName: "Klinik Bersama atau Praktek Dokter@id"
+gender: dcid:Male
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:JointClinicOrDoctorPractice
+
+Node: dcid:Percent_Person_Male_OutpatientTreatment_PracticeTraditionalOrAlternativeMedicine
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of males receiving outpatient treatment at traditional or alternative medicine practices"
+alternateName: "Mempraktikkan pengobatan tradisional atau alternatif@id"
+gender: dcid:Male
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:PracticeTraditionalOrAlternativeMedicine
+
+Node: dcid:Percent_Person_Male_OutpatientTreatment_PracticingDoctorOrMidwife
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of males receiving outpatient treatment at practicing doctors or midwives"
+alternateName: "Praktik Dokter atau Bidan@id"
+gender: dcid:Male
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:PracticingDoctorOrMidwife
+
+Node: dcid:Percent_Person_Male_OutpatientTreatment_PrivateHospital
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of males receiving outpatient treatment at private hospitals"
+alternateName: "Rumah Sakit swasta@id"
+gender: dcid:Male
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:PrivateHospital
+
+Node: dcid:Percent_Person_Male_OutpatientTreatment_VillageMaternityClinicOrIntegratedServiceOrMedicalCenter
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of males receiving outpatient treatment at village maternity clinics, integrated service posts, or medical centers"
+alternateName: "Klinik Bersalin Desa dan Pelayanan Terpadu dan Pusat Kesehatan@id"
+gender: dcid:Male
+healthCareUtilization: dcid:OutpatientTreatment
+healthEstablishmentType: dcid:VillageMaternityClinicOrIntegratedServiceOrMedicalCenter
+
+Node: dcid:Percent_Person_UnmetNeedForHealthServices
+typeOf: dcid:StatisticalVariable
+populationType: dcid:Person
+measuredProperty: dcid:percent
+statType: dcid:measuredValue
+name: "Percentage of population with unmet need for health services"
+alternateName: "Unmet Need of Health@id"
+healthCareAccessStatus: dcid:UnmetNeedForHealthServices
