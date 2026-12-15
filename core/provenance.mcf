@@ -232,6 +232,12 @@ rangeIncludes: dcs:Text
 name: "latestObservationDate"
 description: "Date of the most recent observation in the current data import."
 
+Node: dcid:isBasedOn
+typeOf: schema:Property
+domainIncludes: dcs:Provenance
+rangeIncludes: dcs:Provenance
+description: "Source input Provenance node(s) from which an aggregated or derived Provenance is computed."
+
 # Base DataCommons composite imports
 Node: dcid:dc/base/Place
 typeOf: dcid:Provenance
